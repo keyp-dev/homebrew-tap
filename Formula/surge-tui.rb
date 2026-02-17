@@ -1,8 +1,8 @@
 class SurgeTui < Formula
   desc "Terminal user interface for macOS Surge proxy management"
   homepage "https://github.com/keyp-dev/surge-cli"
-  url "https://github.com/keyp-dev/surge-cli/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "79d9b8ba3ad8eb2b97714d79bb611ce9f3933c225f23448f9a8c8ce135f57153"
+  url "https://github.com/keyp-dev/surge-cli/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "cdba3de7fe536f985ff92799ea7ea62d7f2e87fb303c5bcc69cb8a27bbf3a87c"
   license "MIT"
   head "https://github.com/keyp-dev/surge-cli.git", branch: "main"
 
